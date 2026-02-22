@@ -60,11 +60,16 @@ export const SKILLS: SkillCategory[] = [
 
 export const PROJECTS: Project[] = [
   {
+    title: "Authentication Infrastructure at BUT",
+    description: "Authentication infrastructure composed of an authentication server and an IDM application. Developed in PHP with support for OAuth 2.0, OpenID Connect, and SAML, featuring MFA, passwordless authentication, and user identity management.",
+    techStack: ["PHP", "Symfony", "OAuth 2.0", "OpenID Connect", "SAML"],
+    liveUrl: "https://id.vut.cz.cz/",
+  },
+  {
     title: "Our Past",
     description:
       "Story-driven first-person adventure game focused on exploration and puzzle-solving. Built with Unity and C#, featuring hand-crafted environments and a compelling narrative.",
     techStack: ["Unity", "C#", "Blender"],
-    // githubUrl: "https://github.com",
     liveUrl: "https://store.steampowered.com/app/1376300/Our_Past",
   },
   {
@@ -72,8 +77,6 @@ export const PROJECTS: Project[] = [
     description:
       "Modern landing page for JINAG Hackathon 2023. Focused on performance and visual appeal. Implemented animations and interactive elements to enhance user experience.",
     techStack: ["HTML", "Sass", "LottieFiles", "JavaScript","Vite.js"],
-    // githubUrl: "https://github.com",
-    // liveUrl: "https://example.com",
   },
   {
     title: "Dny AI 2022",

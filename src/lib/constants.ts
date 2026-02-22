@@ -63,7 +63,7 @@ export const PROJECTS: Project[] = [
     title: "Authentication Infrastructure at BUT",
     description: "Authentication infrastructure composed of an authentication server and an IDM application. Developed in PHP with support for OAuth 2.0, OpenID Connect, and SAML, featuring MFA, passwordless authentication, and user identity management.",
     techStack: ["PHP", "Symfony", "OAuth 2.0", "OpenID Connect", "SAML"],
-    liveUrl: "https://id.vut.cz.cz/",
+    liveUrl: "https://id.vut.cz/",
   },
   {
     title: "Our Past",

@@ -40,9 +40,6 @@ export default function Footer() {
               &copy; {new Date().getFullYear()} {HERO.name}. All rights
               reserved.
             </p>
-            <p className="mt-1 font-mono text-xs text-muted-foreground/60">
-              Built with Next.js, Tailwind CSS &amp; shadcn/ui
-            </p>
           </div>
         </div>
       </div>

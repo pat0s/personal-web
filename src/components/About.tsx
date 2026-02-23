@@ -1,5 +1,8 @@
+"use client";
+
 import Image from "next/image";
 import { ABOUT } from "@/lib/constants";
+import { motion } from "framer-motion";
 
 export default function About() {
   return (
@@ -16,7 +19,13 @@ export default function About() {
 
         <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-[340px_1fr]">
           {/* Profile Image */}
-          <div className="flex justify-center md:justify-start">
+          <motion.div
+            initial={{ opacity: 0, x: -60 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
+            className="flex justify-center md:justify-start"
+          >
             <div className="relative h-80 w-80 overflow-hidden rounded-2xl border-2 border-primary/20 shadow-lg shadow-primary/5">
               <Image
                 src="/profile.jpg"
@@ -27,10 +36,16 @@ export default function About() {
                 priority
               />
             </div>
-          </div>
+          </motion.div>
 
           {/* Bio */}
-          <div className="space-y-6">
+          <motion.div
+            initial={{ opacity: 0, x: 60 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
+            transition={{ duration: 0.8, delay: 0.2, ease: [0.25, 0.46, 0.45, 0.94] }}
+            className="space-y-6"
+          >
             {ABOUT.description.map((paragraph, index) => (
               <p
                 key={index}
@@ -39,7 +54,7 @@ export default function About() {
                 {paragraph}
               </p>
             ))}
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>
